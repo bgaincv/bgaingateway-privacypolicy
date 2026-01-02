@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy – Bgain Gateway Private Limited</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Bgain Gateway Private Limited. Learn how we collect, use, share, and protect personal information across our website, landing pages, and campaign lead forms."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Inter (matches your theme typography) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica Neue", "Arial"],
+            },
+            colors: {
+              bg0: "#000000",
+              bg1: "#070607",
+              surface: "#0B0A0B",
+              ink0: "#F2EEE9",
+              ink1: "#D9D1C9",
+              ink2: "#B9AFA6",
+              brand: {
+                DEFAULT: "#B17958",
+                light: "#C18A6A",
+                dark: "#9A6449",
+              },
+            },
+            boxShadow: {
+              soft: "0 10px 24px rgba(0,0,0,0.35)",
+              deep: "0 18px 40px rgba(0,0,0,0.45)",
+              glow: "0 0 0 2px rgba(177,121,88,0.34), 0 0 0 4px rgba(0,0,0,0.92)",
+            },
+            borderRadius: {
+              xl2: "18px",
+              pill: "999px",
+            },
+            backdropBlur: {
+              xl: "20px",
+            },
+            keyframes: {
+              shimmer: {
+                "0%": { backgroundPosition: "0% 50%" },
+                "100%": { backgroundPosition: "100% 50%" },
+              },
+            },
+            animation: {
+              shimmer: "shimmer 7s ease-in-out infinite alternate",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        --bg0: #000000;
+        --bg1: #070607;
+        --surface: #0b0a0b;
+
+        --primary: #b17958;
+        --primaryLight: #c18a6a;
+
+        --ink0: #f2eee9;
+        --ink1: #d9d1c9;
+        --ink2: #b9afa6;
+
+        --border: rgba(242, 238, 233, 0.12);
+        --borderHover: rgba(242, 238, 233, 0.18);
+        --innerStroke: rgba(255, 255, 255, 0.06);
+      }
+
+      html,
+      body {
+        background: var(--bg0);
+        color: var(--ink0);
+      }
+
+      /* Premium scrollbars */
+      *::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+      *::-webkit-scrollbar-track {
+        background: var(--bg1);
+      }
+      *::-webkit-scrollbar-thumb {
+        background: rgba(242, 238, 233, 0.16);
+        border-radius: 999px;
+        border: 2px solid var(--bg1);
+      }
+      *::-webkit-scrollbar-thumb:hover {
+        background: rgba(242, 238, 233, 0.22);
+      }
+
+      ::selection {
+        background: rgba(177, 121, 88, 0.28);
+        color: var(--ink0);
+      }
+
+      /* Glass surface (header-like) */
+      .glass {
+        background: linear-gradient(180deg, rgba(11, 10, 11, 0.64) 0%, rgba(11, 10, 11, 0.42) 100%);
+        border: 1px solid var(--border);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+        backdrop-filter: blur(14px) saturate(130%);
+        -webkit-backdrop-filter: blur(14px) saturate(130%);
+        position: relative;
+      }
+      .glass::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        border-radius: inherit;
+        box-shadow: inset 0 0 0 1px var(--innerStroke);
+      }
+
+      /* Subtle grid + vignette background */
+      .bg-grid {
+        background-image:
+          radial-gradient(ellipse at top, rgba(177, 121, 88, 0.18), transparent 50%),
+          radial-gradient(ellipse at bottom, rgba(29, 154, 170, 0.06), transparent 55%),
+          linear-gradient(to right, rgba(242, 238, 233, 0.045) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(242, 238, 233, 0.045) 1px, transparent 1px);
+        background-size: 100% 100%, 100% 100%, 72px 72px, 72px 72px;
+        background-position: center, center, center, center;
+      }
+
+      /* Keyboard focus */
+      :focus-visible {
+        outline: none;
+        box-shadow: 0 0 0 2px rgba(177, 121, 88, 0.34), 0 0 0 4px rgba(0, 0, 0, 0.92);
+        border-radius: 12px;
+      }
+
+      details > summary {
+        list-style: none;
+      }
+      details > summary::-webkit-details-marker {
+        display: none;
+      }
+
+      /* Print styles */
+      @media print {
+        .no-print {
+          display: none !important;
+        }
+        body {
+          background: #ffffff !important;
+          color: #111827 !important;
+        }
+        .glass {
+          background: #ffffff !important;
+          border-color: #e5e7eb !important;
+          box-shadow: none !important;
+          backdrop-filter: none !important;
+        }
+        a {
+          color: #111827 !important;
+          text-decoration: underline !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-grid min-h-screen font-sans">
+    <!-- Top progress bar -->
+    <div class="no-print fixed left-0 top-0 z-[60] h-[2px] w-full bg-transparent">
+      <div id="progressBar" class="h-full w-0 bg-brand"></div>
+    </div>
+
+    <!-- Sticky header -->
+    <header class="no-print fixed top-0 z-50 w-full">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="glass mt-3 rounded-xl2">
+          <div class="flex items-center justify-between gap-3 px-4 py-3 sm:px-5">
+            <a class="flex items-center gap-3" href="" aria-label="Bgain Gateway home">
+              <img
+                src="./bgainlogo.png"
+                alt="Bgain Gateway"
+                class="h-8 w-auto"
+                loading="eager"
+              />
+            </a>
+
+            <div class="flex items-center gap-2">
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center rounded-pill border border-brand/40 bg-gradient-to-b from-brand/95 to-brand.dark/90 px-4 py-2 text-[12.5px] font-semibold text-bg0 shadow-soft transition hover:brightness-105"
+              >
+                Contact
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="pt-[92px] sm:pt-[100px]">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <!-- Hero -->
+        <section class="relative">
+          <div class="glass overflow-hidden rounded-xl2">
+            <div class="absolute inset-0 opacity-60">
+              <div
+                class="absolute -left-32 -top-32 h-72 w-72 rounded-full bg-brand/18 blur-3xl"
+                aria-hidden="true"
+              ></div>
+              <div
+                class="absolute -right-40 -bottom-40 h-80 w-80 rounded-full bg-ink0/6 blur-3xl"
+                aria-hidden="true"
+              ></div>
+            </div>
+
+            <div class="relative px-5 py-8 sm:px-8 sm:py-10">
+              <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+                <div>
+                  <nav aria-label="Breadcrumb" class="no-print mb-3 text-[12px] text-ink0/60">
+                    <ol class="flex flex-wrap items-center gap-2">
+                      <li>
+                        <a class="hover:text-ink0 transition" href="">Home</a>
+                      </li>
+                      <li class="text-ink0/30">/</li>
+                      <li>
+                        <a class="hover:text-ink0 transition" href="">Legal</a>
+                      </li>
+                      <li class="text-ink0/30">/</li>
+                      <li class="text-ink0/85">Privacy Policy</li>
+                    </ol>
+                  </nav>
+
+                  <div class="heroBadge mt-3 inline-flex items-center gap-2 rounded-pill border border-ink0/10 bg-ink0/5 px-3 py-1.5 text-[12px] font-semibold text-ink0/80">
+                    <span class="h-2 w-2 rounded-full bg-brand"></span>
+                    Privacy & Data Protection
+                  </div>
+
+                  <h1 class="heroTitle mt-4 text-[28px] leading-[1.1] sm:text-[40px] font-extrabold tracking-tight text-ink0">
+                    Privacy Policy
+                    <span class="block text-ink0/70 text-[14px] sm:text-[16px] font-semibold tracking-normal mt-3">
+                      Bgain Gateway Private Limited
+                    </span>
+                  </h1>
+
+                  <p class="heroSub mt-4 max-w-2xl text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/75">
+                    This Privacy Policy explains how we collect, use, share, and protect personal information when you
+                    interact with our website, landing pages, online campaigns (including Meta/Instagram/Facebook lead forms),
+                    and our communication channels such as phone, email, WhatsApp, and social media.
+                  </p>
+
+                  <div class="heroMeta mt-5 flex flex-wrap items-center gap-2 text-[12.5px] text-ink0/65">
+                    <span class="inline-flex items-center gap-2 rounded-pill border border-ink0/10 bg-ink0/5 px-3 py-1.5">
+                      <span class="text-ink0/50">Last updated</span>
+                      <span class="font-semibold text-ink0">2 January 2026</span>
+                    </span>
+                    <span class="inline-flex items-center gap-2 rounded-pill border border-ink0/10 bg-ink0/5 px-3 py-1.5">
+                      <span class="text-ink0/50">Applies to</span>
+                      <span class="font-semibold text-ink0">Website • Landing Pages • Lead Forms</span>
+                    </span>
+                    <span class="inline-flex items-center gap-2 rounded-pill border border-brand/25 bg-brand/10 px-3 py-1.5 text-ink0/85">
+                      We do not sell your personal information
+                    </span>
+                  </div>
+                </div>
+
+                <div class="heroActions flex flex-col gap-2 sm:flex-row sm:items-center">
+                  <a
+                    href="#policy"
+                    class="inline-flex items-center justify-center rounded-pill border border-ink0/10 bg-ink0/5 px-4 py-2.5 text-[12.5px] font-semibold text-ink0/90 transition hover:bg-ink0/8 hover:border-ink0/15"
+                  >
+                    Read policy
+                  </a>
+                  <a
+                    href="#rights"
+                    class="inline-flex items-center justify-center rounded-pill border border-ink0/10 bg-ink0/5 px-4 py-2.5 text-[12.5px] font-semibold text-ink0/90 transition hover:bg-ink0/8 hover:border-ink0/15"
+                  >
+                    Your rights
+                  </a>
+                  <a
+                    href="#contact"
+                    class="inline-flex items-center justify-center rounded-pill border border-brand/40 bg-gradient-to-b from-brand/95 to-brand.dark/90 px-4 py-2.5 text-[12.5px] font-semibold text-bg0 shadow-soft transition hover:brightness-105"
+                  >
+                    Contact for privacy
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div class="heroCard rounded-xl border border-ink0/10 bg-ink0/4 px-4 py-4">
+                  <div class="text-[12px] font-semibold text-ink0/60">Collection</div>
+                  <div class="mt-1 text-[13.5px] font-semibold text-ink0">Direct • Automatic • Campaign platforms</div>
+                  <div class="mt-2 text-[12.5px] text-ink0/70">
+                    Includes lead forms, cookies/pixels, and usage data where applicable.
+                  </div>
+                </div>
+                <div class="heroCard rounded-xl border border-ink0/10 bg-ink0/4 px-4 py-4">
+                  <div class="text-[12px] font-semibold text-ink0/60">Purpose</div>
+                  <div class="mt-1 text-[13.5px] font-semibold text-ink0">Respond • Support • Improve</div>
+                  <div class="mt-2 text-[12.5px] text-ink0/70">
+                    We use data to respond to enquiries, optimize experience, and manage operations.
+                  </div>
+                </div>
+                <div class="heroCard rounded-xl border border-ink0/10 bg-ink0/4 px-4 py-4">
+                  <div class="text-[12px] font-semibold text-ink0/60">Controls</div>
+                  <div class="mt-1 text-[13.5px] font-semibold text-ink0">Opt-out • Access • Deletion requests</div>
+                  <div class="mt-2 text-[12.5px] text-ink0/70">
+                    You can request updates, deletion (where possible), or stop non-essential communication.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Policy (single-column) -->
+        <section id="policy" class="mt-6">
+          <article>
+            <div class="glass rounded-xl2 p-5 sm:p-8">
+              <details class="no-print rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                <summary class="cursor-pointer select-none">
+                  <div class="flex items-center justify-between gap-3">
+                    <div class="text-[12px] font-semibold text-ink0/60">Contents</div>
+                    <div class="text-[12px] font-semibold text-ink0/55">Show/Hide</div>
+                  </div>
+                </summary>
+                <nav aria-label="Table of contents" class="mt-3">
+                  <div id="tocInline" class="grid grid-cols-1 gap-2 sm:grid-cols-2"></div>
+                </nav>
+              </details>
+
+              <div class="contentIntro mt-6">
+                <p class="text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/75">
+                  By visiting our pages, submitting a form, or otherwise sharing your information with us, you agree to the terms of this Privacy Policy.
+                </p>
+              </div>
+
+              <div class="mt-6 space-y-7">
+                <!-- Section 1 -->
+                <section class="policySection scroll-mt-28" id="who-we-are" data-title="1) Who we are">
+                  <div class="flex items-start justify-between gap-4">
+                    <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                      1) Who we are
+                    </h2>
+                    <span class="rounded-pill border border-ink0/10 bg-ink0/5 px-3 py-1.5 text-[12px] font-semibold text-ink0/70">
+                      Overview
+                    </span>
+                  </div>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    Bgain Gateway is an integrated venture studio and growth platform providing services across multiple verticals, including venture studio support
+                    (incubation, branding, business strategy, investor readiness), technology solutions (custom applications and scalable web platforms), real estate services,
+                    architectural services, community platforms, and media/influence initiatives.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 2 -->
+                <section class="policySection scroll-mt-28" id="what-we-collect" data-title="2) What information we collect">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    2) What information we collect
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    We collect information that you provide directly, information collected automatically, and information received via campaign platforms.
+                  </p>
+
+                  <div class="mt-4 grid grid-cols-1 gap-3">
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">A. Information you provide (examples)</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        When you submit an enquiry or lead form, or message/call us, you may provide:
+                      </p>
+                      <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Name</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Phone number</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Email address</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> City / preferred location</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Company / organization name (if applicable)</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Industry (if you choose to share)</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Employee size / team size (if you choose to share)</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Requirements or interests (example: services you need, project goals, timelines)</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Any other details you submit voluntarily</li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">B. Information collected automatically</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        When you visit our website/landing pages, we may collect technical/usage data such as:
+                      </p>
+                      <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-ink0/40"></span> IP address (approximate location)</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-ink0/40"></span> Device type, browser, operating system</li>
+                        <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-ink0/40"></span> Pages visited, time spent, clicks, referral source</li>
+                      </ul>
+                      <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        This may be collected using cookies, pixels, and similar technologies.
+                      </p>
+                    </div>
+
+                    <div class="rounded-xl border border-brand/18 bg-brand/8 p-4" id="meta-lead-forms">
+                      <div class="text-[12px] font-semibold text-ink0/70">C. Information we receive from Meta lead forms (Facebook/Instagram)</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/82">
+                        If you submit a lead form on Meta platforms, Meta may share the details you entered (such as name, phone number, email, and any custom questions)
+                        with us so we can respond to your request.
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 3 -->
+                <section class="policySection scroll-mt-28" id="how-we-use" data-title="3) How we use your information">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    3) How we use your information
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    We use your information for legitimate business purposes such as:
+                  </p>
+                  <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Responding to enquiries and lead form submissions</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Understanding your requirements (including preferred location, industry, and team size when provided)</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Scheduling calls/meetings and providing service information, proposals, or onboarding details</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Improving our pages, content, and user experience</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Measuring and optimizing campaign performance (for example, which ads or channels drive enquiries)</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Maintaining internal records for lead management and customer support</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> Meeting legal, regulatory, or compliance requirements where applicable</li>
+                  </ul>
+                  <div class="mt-4 rounded-xl border border-brand/25 bg-brand/10 px-4 py-3 text-[13.5px] sm:text-[14px] text-ink0/85">
+                    <span class="font-semibold text-ink0">We do not sell your personal information.</span>
+                  </div>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 4 -->
+                <section class="policySection scroll-mt-28" id="communications" data-title="4) Communications and consent (Phone / Email / WhatsApp)">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    4) Communications and consent (Phone / Email / WhatsApp)
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    If you submit your contact details to us, you agree that we may contact you via phone, SMS, email, or WhatsApp to:
+                  </p>
+                  <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-ink0/40"></span> respond to your enquiry, and</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-ink0/40"></span> share relevant information related to your request.</li>
+                  </ul>
+                  <div class="mt-4 rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                    <div class="text-[12px] font-semibold text-ink0/60">Opt-out</div>
+                    <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                      You can ask us to stop non-essential communications at any time by replying <span class="font-semibold text-ink0">“STOP”</span> on WhatsApp, using unsubscribe options (where available), or contacting us directly (see Contact section).
+                    </p>
+                  </div>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 5 -->
+                <section class="policySection scroll-mt-28" id="cookies" data-title="5) Cookies, pixels, and analytics (including advertising measurement)">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    5) Cookies, pixels, and analytics (including advertising measurement)
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    Our website/landing pages and campaigns may use cookies, analytics tools, and advertising pixels/tags (including Meta technologies) to:
+                  </p>
+                  <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> understand visitor behavior,</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> improve performance and user experience, and</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> measure marketing effectiveness.</li>
+                  </ul>
+                  <p class="mt-4 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    You can control cookies through your browser settings. If you disable cookies, some site functionality may be affected.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 6 -->
+                <section class="policySection scroll-mt-28" id="sharing" data-title="6) How we share information">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    6) How we share information
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    We share personal information only as needed and in a controlled manner:
+                  </p>
+
+                  <div class="mt-4 grid grid-cols-1 gap-3">
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">A. Internally</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        With authorized team members who need it to respond to you and deliver services.
+                      </p>
+                    </div>
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">B. With service providers</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        We may use third-party providers for web hosting, analytics, CRM/lead management, communications (email/WhatsApp), and marketing tools.
+                        These providers process data on our behalf under appropriate confidentiality/security obligations.
+                      </p>
+                    </div>
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">C. Legal / regulatory</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        We may disclose information if required by law, court order, or valid legal process.
+                      </p>
+                    </div>
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">D. With partners (only when relevant and appropriate)</div>
+                      <p class="mt-2 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                        Where your request involves collaboration across the ecosystem (for example, a specific service vertical), we may coordinate internally across relevant teams.
+                        If sharing with an external partner is necessary, we will do so in a limited way and, where required, with appropriate consent.
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 7 -->
+                <section class="policySection scroll-mt-28" id="security" data-title="7) Data security">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    7) Data security
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    We apply reasonable technical and organizational safeguards designed to protect personal information from unauthorized access, alteration, disclosure, or destruction.
+                    However, no online system is 100% secure, and we cannot guarantee absolute security.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 8 -->
+                <section class="policySection scroll-mt-28" id="retention" data-title="8) Data retention">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    8) Data retention
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    We retain personal information only for as long as necessary to:
+                  </p>
+                  <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> respond to and manage your enquiry,</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> maintain business records and communications history, and</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> comply with legal/accounting requirements where applicable.</li>
+                  </ul>
+                  <p class="mt-4 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    When information is no longer required, we aim to delete, anonymize, or securely archive it.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 9 -->
+                <section class="policySection scroll-mt-28" id="rights" data-title="9) Your rights and choices">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    9) Your rights and choices
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    Depending on applicable laws, you may have the right to:
+                  </p>
+                  <ul class="mt-3 space-y-2 text-[13.5px] sm:text-[14px] text-ink0/78">
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> request access to your personal information,</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> request correction of inaccurate data,</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> request deletion (subject to legal/legitimate retention needs), and</li>
+                    <li class="flex gap-2"><span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand"></span> withdraw consent for non-essential communications.</li>
+                  </ul>
+                  <p class="mt-4 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    To make a request, contact us using the details below. We may verify your identity before processing certain requests.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 10 -->
+                <section class="policySection scroll-mt-28" id="children" data-title="10) Children’s privacy">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    10) Children’s privacy
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    Our services and campaigns are not intended for children. We do not knowingly collect personal information from children.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 11 -->
+                <section class="policySection scroll-mt-28" id="third-party" data-title="11) Third-party links">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    11) Third-party links
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    Our pages may contain links to third-party websites or platforms. We are not responsible for their privacy practices.
+                    Please review the privacy policies of those third parties before sharing personal information with them.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 12 -->
+                <section class="policySection scroll-mt-28" id="changes" data-title="12) Changes to this Privacy Policy">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    12) Changes to this Privacy Policy
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    We may update this Privacy Policy from time to time to reflect changes in services, legal requirements, or operational practices.
+                    Updates will be posted on this page with a revised “Last updated” date.
+                  </p>
+                </section>
+
+                <div class="h-px w-full bg-ink0/10"></div>
+
+                <!-- Section 13 -->
+                <section class="policySection scroll-mt-28" id="contact" data-title="13) Contact">
+                  <h2 class="text-[16px] sm:text-[18px] font-extrabold tracking-tight text-ink0">
+                    13) Contact
+                  </h2>
+                  <p class="mt-3 text-[13.5px] sm:text-[14px] leading-relaxed text-ink0/78">
+                    For privacy-related questions, requests, or concerns, contact:
+                  </p>
+
+                  <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">Company</div>
+                      <div class="mt-2 text-[13.5px] font-semibold text-ink0">Bgain Gateway Private Limited</div>
+                    </div>
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">Email</div>
+                      <a
+                        class="mt-2 inline-flex text-[13.5px] font-semibold text-ink0 underline decoration-brand/40 underline-offset-4 hover:decoration-brand/80"
+                        href="mailto:hyd@bgaingateway.com"
+                      >
+                        hyd@bgaingateway.com
+                      </a>
+                    </div>
+                    <div class="rounded-xl border border-ink0/10 bg-ink0/4 p-4">
+                      <div class="text-[12px] font-semibold text-ink0/60">Phone</div>
+                      <a
+                        class="mt-2 inline-flex text-[13.5px] font-semibold text-ink0 underline decoration-brand/40 underline-offset-4 hover:decoration-brand/80"
+                        href="tel:+918106767700"
+                      >
+                        +91 8106767700
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="mt-5 rounded-xl border border-ink0/10 bg-ink0/4 p-4 text-[12.5px] text-ink0/70 leading-relaxed">
+                    If you reached this policy from a Meta lead form, you can return to the form and adjust your submission preferences where available.
+                    You can also contact us directly to request access/correction/deletion as described above.
+                  </div>
+                </section>
+              </div>
+            </div>
+
+            <footer class="mt-6 mb-10">
+              <div class="glass rounded-xl2 px-5 py-5 sm:px-8">
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                  <div>
+                    <div class="text-[12px] font-semibold text-ink0/60">Bgain Gateway Private Limited</div>
+                    <div class="mt-1 text-[12.5px] text-ink0/70">
+                      © <span id="year"></span> • Privacy Policy • Last updated: 2 January 2026
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    <button
+                      id="copyLinkBtn"
+                      type="button"
+                      class="rounded-pill border border-ink0/10 bg-ink0/5 px-4 py-2 text-[12.5px] font-semibold text-ink0/85 transition hover:bg-ink0/8"
+                    >
+                      Copy page link
+                    </button>
+                    <button
+                      id="backToTopBtn"
+                      type="button"
+                      class="rounded-pill border border-brand/40 bg-gradient-to-b from-brand/95 to-brand.dark/90 px-4 py-2 text-[12.5px] font-semibold text-bg0 shadow-soft transition hover:brightness-105"
+                    >
+                      Back to top
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </footer>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- Toast -->
+    <div
+      id="toast"
+      class="no-print pointer-events-none fixed bottom-5 left-1/2 z-[80] hidden -translate-x-1/2"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <div class="glass rounded-pill px-4 py-2 text-[12.5px] font-semibold text-ink0/90">
+        Link copied
+      </div>
+    </div>
+
+        <script>
+      (() => {
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        // Footer year
+        const yearEl = document.getElementById("year");
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        // Print
+        const printBtn = document.getElementById("printBtn");
+        if (printBtn) printBtn.addEventListener("click", () => window.print());
+
+        // Progress bar
+        const progressBar = document.getElementById("progressBar");
+        function updateProgressBar() {
+          if (!progressBar) return;
+          const scrollTop = window.scrollY || document.documentElement.scrollTop;
+          const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+          progressBar.style.width = `${progress}%`;
+        }
+        window.addEventListener("scroll", updateProgressBar, { passive: true });
+        updateProgressBar();
+
+        // Toast (for copy link)
+        const toast = document.getElementById("toast");
+        let toastTimer = null;
+        function showToast(message) {
+          if (!toast) return;
+          const inner = toast.querySelector("div");
+          if (inner) inner.textContent = message;
+          toast.classList.remove("hidden");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => toast.classList.add("hidden"), 1600);
+        }
+
+        // Copy link
+        const copyLinkBtn = document.getElementById("copyLinkBtn");
+        if (copyLinkBtn) {
+          copyLinkBtn.addEventListener("click", async () => {
+            try {
+              const url = window.location.href;
+              if (navigator.clipboard?.writeText) {
+                await navigator.clipboard.writeText(url);
+              } else {
+                const temp = document.createElement("textarea");
+                temp.value = url;
+                temp.setAttribute("readonly", "");
+                temp.style.position = "fixed";
+                temp.style.left = "-9999px";
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand("copy");
+                temp.remove();
+              }
+              showToast("Link copied");
+            } catch {
+              showToast("Copy failed");
+            }
+          });
+        }
+
+        // Back to top
+        const backToTopBtn = document.getElementById("backToTopBtn");
+        if (backToTopBtn) {
+          backToTopBtn.addEventListener("click", () =>
+            window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" })
+          );
+        }
+
+        // Inline TOC (no sidebar)
+        const tocInline = document.getElementById("tocInline");
+        const policySections = Array.from(document.querySelectorAll(".policySection[id]"));
+        if (tocInline && policySections.length) {
+          const frag = document.createDocumentFragment();
+
+          for (const section of policySections) {
+            const id = section.id;
+            const label =
+              section.getAttribute("data-title") ||
+              section.querySelector("h2")?.textContent?.trim() ||
+              id.replace(/-/g, " ");
+
+            const a = document.createElement("a");
+            a.href = `#${id}`;
+            a.className =
+              "tocLink group flex items-center justify-between rounded-xl border border-ink0/10 bg-ink0/5 px-3 py-2 text-[12.5px] font-semibold text-ink0/80 transition hover:bg-ink0/8 hover:border-ink0/15";
+            a.setAttribute("data-target", id);
+
+            const left = document.createElement("span");
+            left.className = "truncate";
+            left.textContent = label;
+
+            const right = document.createElement("span");
+            right.className = "ml-3 text-ink0/45 transition group-hover:text-ink0/60";
+            right.textContent = "?";
+
+            a.appendChild(left);
+            a.appendChild(right);
+
+            a.addEventListener("click", (e) => {
+              e.preventDefault();
+              section.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+              history.replaceState(null, "", `#${id}`);
+            });
+
+            frag.appendChild(a);
+          }
+
+          tocInline.appendChild(frag);
+
+          function setActiveToc(id) {
+            document.querySelectorAll(".tocLink").forEach((el) => {
+              const active = el.getAttribute("data-target") === id;
+              el.classList.toggle("border-brand/35", active);
+              el.classList.toggle("bg-brand/10", active);
+              el.classList.toggle("text-ink0", active);
+              el.classList.toggle("text-ink0/80", !active);
+            });
+          }
+
+          const obs = new IntersectionObserver(
+            (entries) => {
+              for (const entry of entries) {
+                if (entry.isIntersecting) setActiveToc(entry.target.id);
+              }
+            },
+            { rootMargin: "-30% 0px -65% 0px", threshold: 0.01 }
+          );
+          policySections.forEach((s) => obs.observe(s));
+
+          const initialHash = (window.location.hash || "").replace("#", "");
+          if (initialHash) setActiveToc(initialHash);
+        }
+      })();
+    </script>
+
+  </body>
+</html>
